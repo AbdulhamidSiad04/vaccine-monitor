@@ -26,12 +26,22 @@ Things I don't know, that I will need to do research on:
 
 **Proof of Concept**
 
+For the breadboard prototype I'll use the STM32G031K8 on a development board. The TMP117 Adafruit breakout has header pins so that plugs right into the breadboard. Same with the ST7735S display module.
+
+I'll start with getting the MCU running, blinking an LED, and getting USART debug output going through the programmer's virtual com port. Then I'll bring up I2C and try to read the TMP117's Device register to confirm the bus is working. After that I'll work on actually reading temperature and getting the display going.
 
 **Stretch Goals**
 
+if I have time, I'd like to implement low power mode where the STM32 goes into Stop mode between readings and wakes up on the TMP117 ALERT interrupt. This would extend battery life significantly since the MCU would only be active when something actually needs attention.
+
+If I were to take this further beyond the course, a custom PCB with all components on board would be the way to go. But for now, breadboard is the target.
 
 **Final Build**
+For the final build I'm planning to design a custom PCB and have JLCPCB assemble most of it. The chips and the smaller resistors and caps I'll leave for them to place since that stuff is hard to solder by hand. The easier things like headers, switches, and connectors I'll solder myself.
 
+I also want to 3D print a case for it. I'll design it in a free CAD program and use the school's 3D printer to make it. The case just needs to hold the PCB and leave openings for the display, LEDs, switch, and USB charging port.
+
+The whole thing should be small enough to sit inside or near a vaccine fridge without getting in the way.
 
 **Schedule**
 
