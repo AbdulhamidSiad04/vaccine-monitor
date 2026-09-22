@@ -13,8 +13,6 @@
 // always include your own header
 #include "gpio.h"
 #include "usart.h"
-
-#include "stm32g031xx.h"
 #include <stdio.h>
 // *required* system/user includes go here
 
@@ -49,10 +47,17 @@ int utiDelayRx(USART_TypeDef *pUSART,int ms)
 int utiDelay(int ms) 
 { 
   for(int i = 0; i < ms; ++i) // assumption is inner (j) loop is 1 ms
-    for(int j = 0; j < 571; ++j)
+    for(int j = 0; j < 3800; ++j)
       //_NOP(); //Atomic NOP from CMSIS
       __asm__ volatile ("nop"); //Inline assembly nop
   return 0;
+}
+
+void utiDelayUs(uint32_t us)
+{
+    for(uint32_t i = 0; i < us; i++)
+        for(volatile uint32_t j = 0; j < 64; j++)
+            __asm__ volatile ("nop");
 }
 
 /// @brief 
@@ -91,9 +96,10 @@ int _GPIO_SetPinMode (GPIO_TypeDef * pPort, int PinNumber, _GPIO_PinMode mode)
                                                                      //mask 0b11 : 3decimal shifted left by 2*pinNumber given and invert it      
      pPort->MODER |= (mode << (2 * PinNumber));                      //Write The requested mode to into that 2bit field that's empty
      return 0;
-                                                                      //and lined up ready to take values                                                           //To use it user provides port(GPIOB,GPIOA...),PinNumber(0,1,2..),mode(input,output..)
+                                                                      //and lined up ready to take values                              
+                                                                      //To use it user provides port(GPIOB,GPIOA...),PinNumber(0,1,2..),mode(input,output..)
 }
-
+  
 /// @brief 
 // Validate that the port pin is valid (0-15)
 // Use the ODR register of the provided port to toggle the pin state (XOR operation)
@@ -188,7 +194,19 @@ int _GPIO_GetPinOState (GPIO_TypeDef * pPort, int PinNumber){
     }
     if((pPort->ODR & (0b1 << PinNumber)) !=0) return 1;
     else return 0;
+}
 
+
+int _GPIO_SetPinOState (GPIO_TypeDef * pPort, int PinNumber, int state){
+    if(!pPort || PinNumber < 0 ||PinNumber > 15) 
+    {
+        printf("Out of Range Value");                                //Just a save guard for pointer is null or pin is out side of  0-15 range
+        return 0;
+    }
+   
+    if(state) pPort->BSRR = 1<< PinNumber;       // bit sets high cuz 0-15 does that
+    else pPort-> BSRR = (1 << (PinNumber + 16)); // bit resets and becomes low cuz 16-31 does that
+    return 0;
 }
 
 
@@ -196,7 +214,7 @@ int _GPIO_GetPinOState (GPIO_TypeDef * pPort, int PinNumber){
 /// @param GPIO Port
 /// @param GPIO pin
 /// @param AF
-int _GPIO_SetPinAlternateFunction(GPIO_TypeDef * pPort, unsigned int PinNumber,unsigned int FunctionNumber)
+int GPIO_InitAlternateF(GPIO_TypeDef * pPort, unsigned int PinNumber,unsigned int FunctionNumber)
 {
 //AFR feilds : 4 Bits per pin
 //AFRL = AFR[0] : pin (0-7)
@@ -215,7 +233,7 @@ int _GPIO_SetPinAlternateFunction(GPIO_TypeDef * pPort, unsigned int PinNumber,u
   }
   //Will then set the AFR Register for the desired alternate function
   //IF FunctionNumber > 7 then it will USE high Register
-  if(FunctionNumber >= 8)
+  if(PinNumber >= 8)
   {
   //First Will Clear my three bits : pin 8 is offset 0 hence the -8
   pPort -> AFR[1] &= ~(0xF << ((PinNumber - 8) * 4));
@@ -234,6 +252,39 @@ int _GPIO_SetPinAlternateFunction(GPIO_TypeDef * pPort, unsigned int PinNumber,u
 
   //Lastly will turn on the pin wit the alternate function enabled: mode =alternatefunction
   return _GPIO_SetPinMode(pPort,PinNumber,_GPIO_PinMode_AlternateFunction);
+}
+
+/// @brief Sets a GPIO pin to open-drain output type
+/// @param pPort  : the GPIO port ex GPIOA, GPIOB
+/// @param PinNumber : the pin number 0-15
+void GPIO_SetOpenDrain(GPIO_TypeDef* pPort, int PinNumber)
+{
+    if(!pPort || PinNumber < 0 || PinNumber > 15)
+    {
+        printf("Out of Range Value");
+        return;
+    }
+    // OTYPER register: 0 = push-pull (default), 1 = open-drain
+    // 1 bit per pin so just shift 1 by PinNumber same as ODR
+    pPort->OTYPER |= (0b1 << PinNumber);
+}
+
+/// @brief Sets internal pull-up or pull-down resistor on a GPIO pin
+/// @param pPort  : the GPIO port ex GPIOA, GPIOB
+/// @param PinNumber : the pin number 0-15
+/// @param pull : 0 = no pull, 1 = pull-up, 2 = pull-down
+void GPIO_SetPull(GPIO_TypeDef* pPort, int PinNumber, int pull)
+{
+    if(!pPort || PinNumber < 0 || PinNumber > 15)
+    {
+        printf("Out of Range Value");
+        return;
+    }
+    // PUPDR register: 2 bits per pin, same pattern as MODER
+    // 00 = no pull, 01 = pull-up, 10 = pull-down
+    pPort->PUPDR &= ~(0b11 << (2 * PinNumber));   // clear the 2 bits for this pin
+    pPort->PUPDR |= (pull << (2 * PinNumber));    // write the new pull setting
+
 }
 
 

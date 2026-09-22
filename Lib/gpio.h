@@ -12,6 +12,7 @@
 #ifndef  _GPIO_H 
 #define _GPIO_H
 #include "stm32g031xx.h"
+
 // *required* system includes go here
 // *required* user includes go here
 
@@ -47,8 +48,11 @@ int _GPIO_GetPinIState (GPIO_TypeDef * pPort, int PinNumber);
 int _GPIO_GetPinOState (GPIO_TypeDef * pPort, int PinNumber);
 void _GPIO_ClockEnable (GPIO_TypeDef * pPort);
 
-int _GPIO_SetPinAlternateFunction(GPIO_TypeDef * pPort, unsigned int PinNumber,unsigned int FunctionNumber);
+int GPIO_InitAlternateF(GPIO_TypeDef * pPort, unsigned int PinNumber,unsigned int FunctionNumber);
 int utiDelayRx(USART_TypeDef *pUSART,int ms);
+void GPIO_SetOpenDrain(GPIO_TypeDef* pPort, int PinNumber);
+void GPIO_SetPull(GPIO_TypeDef* pPort, int PinNumber, int pull);
+int _GPIO_SetPinOState (GPIO_TypeDef * pPort, int PinNumber, int state);
 //Function to be able to reuse any time delay given
 //fucntion creation
 // void Delay(void){
