@@ -5,6 +5,7 @@
 "Output/Debug/Obj/Vaccine_Temp_Monitor/main.o"
 "Output/Debug/Obj/Vaccine_Temp_Monitor/spi.o"
 "Output/Debug/Obj/Vaccine_Temp_Monitor/usart.o"
+"Output/Debug/Obj/Vaccine_Temp_Monitor/st7735.o"
 "Output/Debug/Obj/Vaccine_Temp_Monitor/SEGGER_THUMB_Startup.o"
 "Output/Debug/Obj/Vaccine_Temp_Monitor/stm32g031xx_Vectors.o"
 "Output/Debug/Obj/Vaccine_Temp_Monitor/STM32G0xx_Startup.o"

@@ -8,15 +8,21 @@
 #include "gpio.h"
 #include "usart.h"
 #include "i2c.h"
+#include "spi.h"
 
 #define TMP117_ADDR  0x48
 #define TMP117_TEMP  0x00
 #define TMP117_ID    0x0F
 
+void LCD_Cmd(uint8_t c);
+void LCD_Data(uint8_t d);
+void LCD_Fill(uint16_t color);
 int main(void) {
   //One time init
   char buf[64];
   uint8_t rx[2];
+  uint16_t colors[3] = {0xF800, 0x07E0, 0x001F};    // red, green, blue
+  int c = 0;
 
   //Blink leds
   //Enable power interface clock (RM 5.4.15)
@@ -43,10 +49,35 @@ int main(void) {
   // 100 kHz, assumes I2C1 clocked at 16 MHz
   I2C_Init(I2C1, I2C_Standard);
 
+  //ST7735 SPI config
+  // PB3 = AF0 -> SPI1_SCK
+  // PB5 = AF0 -> SPI1_MOSI
+  GPIO_InitAlternateF(GPIOB, 3, 0);
+  GPIO_InitAlternateF(GPIOB, 5, 0);
+  SPI_Init(SPI1, SPI_Div4);   // 16MHz / 4 = 4MHz
+
+  // display control pins are outputs
+  _GPIO_ClockEnable(GPIOA);
+  _GPIO_SetPinMode(GPIOA, 0, _GPIO_PinMode_Output); // A0
+  _GPIO_SetPinMode(GPIOA, 1, _GPIO_PinMode_Output); // RESET
+  _GPIO_SetPinMode(GPIOA, 4, _GPIO_PinMode_Output); // CS
+  _GPIO_PinSet(GPIOA, 4);                           // CS idle high
+
+  // wake up the display
+  _GPIO_PinClear(GPIOA, 1);
+  utiDelay(10);                                     // reset low
+  _GPIO_PinSet(GPIOA, 1);
+  utiDelay(120);                                    // reset high, let it settle
+  LCD_Cmd(0x11);
+  utiDelay(120);                                    // sleep out
+  LCD_Cmd(0x3A);
+  LCD_Data(0x05);                                   // 16-bit color
+  LCD_Cmd(0x29);                                    // display on
+
   //Infinite loop
   while (1)
    {
-    // Device ID check which should be 0x0117
+    // Device ID check (should be 0x0117)
     if (I2C_Readreg(I2C1, TMP117_ADDR, TMP117_ID, rx, 2))
     {
       uint16_t id = (rx[0] << 8) | rx[1];
@@ -82,9 +113,16 @@ int main(void) {
       _USART_TxStringXY(USART2, 15, 4, buf);
     }
 
+    // cycle the display red -> green -> blue to show SPI and the display are alive
+    LCD_Fill(colors[c]);
+    c++;
+    if (c > 2)
+    {
+      c = 0;
+    }
+
     utiDelay(500);
     _GPIO_PinToggle(GPIOC,6);
    }
 }
-
 /*************************** End of file ****************************/

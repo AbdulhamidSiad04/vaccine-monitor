@@ -72,6 +72,8 @@
       <file file_name="main.c" />
       <file file_name="../../Lib/spi.c" />
       <file file_name="../../Lib/spi.h" />
+      <file file_name="../../Lib/st7735.c" />
+      <file file_name="../../Lib/st7735.h" />
       <file file_name="../../Lib/usart.c" />
       <file file_name="../../Lib/usart.h" />
     </folder>
