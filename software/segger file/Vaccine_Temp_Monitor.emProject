@@ -67,7 +67,11 @@
       <file file_name="../../Lib/clock.h" />
       <file file_name="../../Lib/gpio.c" />
       <file file_name="../../Lib/gpio.h" />
+      <file file_name="../../Lib/i2c.c" />
+      <file file_name="../../Lib/i2c.h" />
       <file file_name="main.c" />
+      <file file_name="../../Lib/spi.c" />
+      <file file_name="../../Lib/spi.h" />
       <file file_name="../../Lib/usart.c" />
       <file file_name="../../Lib/usart.h" />
     </folder>

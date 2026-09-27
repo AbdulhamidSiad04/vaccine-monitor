@@ -43,8 +43,8 @@ _GPIO_ClockEnable(GPIOA);
 //Ensure that the peripheral clock is enabled for USART2 (RCC_APBENR1 (RM::5.4.15))
 RCC->APBENR1 |= RCC_APBENR1_USART2EN;
 //Set pins PA2 and PA3
-_GPIO_SetPinAlternateFunction(GPIOA,2,1);
-_GPIO_SetPinAlternateFunction(GPIOA,3,1);
+GPIO_InitAlternateF(GPIOA,2,1);
+GPIO_InitAlternateF(GPIOA,3,1);
 USART2 -> CR1 &= ~USART_CR1_UE;
 //Set the BAUD rate for the UART, using 10x fixed point arithmetic conversion with the provided bus rate and desired BAUD rate in the calculation. (USART_BRR (RM::33.8.5))
 USART2->BRR =((bus_rate * 10l) / baud_rate + 5l) / 10; 
@@ -63,8 +63,8 @@ _GPIO_ClockEnable(GPIOA);
 //Ensure that the peripheral clock is enabled for USART2 (RCC_APBENR1 (RM::5.4.15))
 RCC->APBENR2 |= RCC_APBENR2_USART1EN;
 //Set pins PA9 and PB6
-_GPIO_SetPinAlternateFunction(GPIOA,9,1); //TX
-_GPIO_SetPinAlternateFunction(GPIOA,10,1);//RX
+GPIO_InitAlternateF(GPIOA,9,1); //TX
+GPIO_InitAlternateF(GPIOA,10,1);//RX
 USART1 -> CR1 &= ~USART_CR1_UE;
 //Set the BAUD rate for the UART, using 10x fixed point arithmetic conversion with the provided bus rate and desired BAUD rate in the calculation. (USART_BRR (RM::33.8.5))
 USART1->BRR =((bus_rate * 10l) / baud_rate + 5l) / 10; 
