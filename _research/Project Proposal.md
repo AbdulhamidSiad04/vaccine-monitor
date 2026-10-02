@@ -3,7 +3,8 @@
 **Abstract**
 
 I'm building a portable temperature monitor for a vaccine cold chain storage. Vaccines need to stay in the designated 2 to 8 range degree Celsius if it goes outside of that range they tend to go bad.
-My device will sit next to or inside of the fridge, shows the current temperature on a SPI display, and if something goes wrong it will alert the responsible person using LEDs and buzzer. The whole things needs to run on a battery power so it can work without being plugged into anything else.
+My device will sit next to or inside of the fridge, shows the current temperature on a SPI display, and if something goes wrong it will alert the responsible person using LEDs and buzzer.
+When an alarm triggers, the red LED turns on and the buzzer sounds continuously until the temperature returns to the safe range. The display will show the current temperature along with a warning message so the user knows exactly what's going on. The device also logs every out of range events with a timestamp using the STM32's built-in RTC and stores it to flash memory, so even if nobody is watching the device, there's a full history of what happened and when. The user can scroll through past out of range events  on the display to review. The whole things needs to run on a battery power so it can work without being plugged into anything else.
 
 **Hardware**
 In this project I will be using the STM32G031K8 as my microcontroller, It's a 32 pin LQFP package. It has I2C,SPI, and USART which covers everything I need for this project.
@@ -14,7 +15,7 @@ The Display will be ST7735S LCD using SPI 1.8 inch, It will shows the current te
 
 I'll have 3 LEDs, green for safe, yellow for warning, red for alarm. Each one gets a current limiting resistor. There's also a buzzer for the alarm, It will be driven through NPN transistor since the GPIO can't push enough current on it's own.
 
-For the power I'm planning to use LiHV battery (around 3.8 to 3.9V). The problem will be the STM32 can only handle up to 3.6v on the VDD, so I need a 3.3v regulator between the battery and everything else. Will choose it later. The battery gets charged through a TP4056 USB charger module. I'll also have a power switch so the battery doesn't just drain when the device is sitting around. Sits between the positive terminal of the battery and the rest of the PCB's power circuit.
+For the power : Based on the datasheets, the rough power budget looks like this: the STM32 at 64MHz draws about 7mA, the TMP117 is basically nothing at 3.5uA, the ST7735 display with backlight is around 30mA, one LED at a time is about 20mA, and the buzzer during alarm is about 30mA. Normal operation should be around 57mA total, or about 67mA when the buzzer is going. I'm going with the TLV75533PDYDR as the LDO which can handle up to 500mA, way more than I need. A 1000mAh battery should give me roughly 17 hours of continuous runtime, more if I get low power mode working.
 
 **Research**
 Things I don't know, that I will need to do research on:
@@ -64,3 +65,4 @@ Week 10
 When PCBs arrive
 - assemble, program, and test with current software.
 - complete added features, assemble into case
+
