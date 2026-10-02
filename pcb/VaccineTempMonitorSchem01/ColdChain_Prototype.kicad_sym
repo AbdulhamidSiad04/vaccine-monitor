@@ -1,0 +1,719 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "NUCLEO-G031K8"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 19.304 66.548 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "NUCLEO-G031K8_0_1"
+			(rectangle
+				(start 19.05 66.04)
+				(end 29.21 39.37)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "NUCLEO-G031K8_1_1"
+			(pin bidirectional line
+				(at 16.51 62.23 0)
+				(length 2.54)
+				(name "PB6_SCL"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-1"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 16.51 58.42 0)
+				(length 2.54)
+				(name "PB7_SDA"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-2"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 24.13 36.83 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.1778 0.1778)
+						)
+					)
+				)
+				(number "CN3-4"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 41.91 180)
+				(length 2.54)
+				(name "PA9_BUZZER"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-8"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 49.53 180)
+				(length 2.54)
+				(name "PB0_LED_GREEN"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-9"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 46.99 180)
+				(length 2.54)
+				(name "PB2_LED_YELLOW"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-10"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 44.45 180)
+				(length 2.54)
+				(name "PB8_LED_RED"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-11"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 16.51 54.61 0)
+				(length 2.54)
+				(name "PA8_Alert"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-12"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 54.61 180)
+				(length 2.54)
+				(name "PB5_MOSI"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN3-14"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 52.07 180)
+				(length 2.54)
+				(name "PA4_CS"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN4-10"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 57.15 180)
+				(length 2.54)
+				(name "PA1_RESET"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN4-11"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 59.69 180)
+				(length 2.54)
+				(name "PA0_DC"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN4-12"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 24.13 68.58 270)
+				(length 2.54)
+				(name "+3V3"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN4-14"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 29.21 62.23 180)
+				(length 2.54)
+				(name "PB3_SCK"
+					(effects
+						(font
+							(size 0.254 0.254)
+						)
+					)
+				)
+				(number "CN4-15"
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "ST7735_Module"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 22.098 70.104 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "ST7735_Module_0_1"
+			(rectangle
+				(start 21.59 68.58)
+				(end 60.96 41.91)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "ST7735_Module_1_1"
+			(pin power_in line
+				(at 40.64 71.12 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin1"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 39.37 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin2"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 64.77 0)
+				(length 2.54)
+				(name "SCK"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin3"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 62.23 0)
+				(length 2.54)
+				(name "SDA"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin4"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 59.69 0)
+				(length 2.54)
+				(name "A0"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin5"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 57.15 0)
+				(length 2.54)
+				(name "RESET"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin6"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 54.61 0)
+				(length 2.54)
+				(name "CS"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin7"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 19.05 52.07 0)
+				(length 2.54)
+				(name "LED"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin8"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TMP117_Breakout"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 23.622 35.052 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TMP117_Breakout_0_1"
+			(rectangle
+				(start 22.86 34.29)
+				(end 40.64 19.05)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TMP117_Breakout_1_1"
+			(pin power_in line
+				(at 31.75 36.83 270)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin1"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 31.75 16.51 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin2"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 20.32 33.02 0)
+				(length 2.54)
+				(name "SCL"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin3"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 29.21 0)
+				(length 2.54)
+				(name "SDA"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin4"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 20.32 25.4 0)
+				(length 2.54)
+				(name "Alert"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(number "Pin5"
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
