@@ -4419,6 +4419,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "put a timer\nmaybe if later need to control the brightness will be able to\n"
+		(exclude_from_sim no)
+		(at 42.672 131.064 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f8b786ff-ac3c-46d0-8c33-cb45791cd12b")
+	)
 	(junction
 		(at 78.74 31.75)
 		(diameter 0)
@@ -5916,6 +5926,16 @@
 			(justify left bottom)
 		)
 		(uuid "521086c8-6901-4faa-bad8-c4a36b9864f9")
+	)
+	(label "label these pin 4 and 5 on what they doing or just have label like NRST"
+		(at 156.21 80.01 0)
+		(effects
+			(font
+				(size 0.381 0.381)
+			)
+			(justify left bottom)
+		)
+		(uuid "54028539-3e75-4b2d-a5e4-1f66816ef734")
 	)
 	(label "NRST"
 		(at 179.07 82.55 0)
