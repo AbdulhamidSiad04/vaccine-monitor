@@ -4510,7 +4510,7 @@
 		(uuid "ad46b92f-9467-4c2c-a135-9dc432df3986")
 	)
 	(junction
-		(at 127 29.21)
+		(at 123.19 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ada8b145-0dce-4a05-8236-4f4e3e8b5628")
@@ -4999,6 +4999,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 41.91) (xy 127 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58076de1-3128-4586-94fd-9073d6ab286b")
+	)
+	(wire
+		(pts
 			(xy 102.87 34.29) (xy 102.87 36.83)
 		)
 		(stroke
@@ -5219,7 +5229,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 29.21) (xy 127 41.91)
+			(xy 123.19 29.21) (xy 123.19 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5309,6 +5319,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 29.21) (xy 132.08 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "938ba0e5-7442-4fde-9b80-b693559e68b4")
+	)
+	(wire
+		(pts
 			(xy 162.56 46.99) (xy 161.29 46.99)
 		)
 		(stroke
@@ -5356,16 +5376,6 @@
 			(type default)
 		)
 		(uuid "982bbd42-40d8-4d57-bef6-43fc4c0552ea")
-	)
-	(wire
-		(pts
-			(xy 127 29.21) (xy 132.08 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a8cdddd-0499-4f52-8bc6-b1d8d9a5c281")
 	)
 	(wire
 		(pts
@@ -5669,7 +5679,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 27.94) (xy 127 29.21)
+			(xy 123.19 27.94) (xy 123.19 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5999,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Value" "TP4056_IN"
+		(property "Value" "TP4056_OUT"
 			(at 13.97 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +6019,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 20.32 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -6173,7 +6183,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 178.1048 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6331,7 +6341,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 150.622 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -6412,7 +6422,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 91.44 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6732,7 +6742,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
 			(at 78.105 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -7119,7 +7129,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 38.862 0)
+			(at 128.778 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7206,7 +7216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_0900PC15J0013"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 140.6652 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7365,7 +7375,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 143.002 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -7990,7 +8000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 77.7748 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8071,7 +8081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 144.78 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -8132,7 +8142,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 127 27.94 0)
+		(at 123.19 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8143,7 +8153,7 @@
 		(fields_autoplaced yes)
 		(uuid "593c9756-3699-4e99-a1f0-e78fbb89052a")
 		(property "Reference" "#PWR02"
-			(at 127 31.75 0)
+			(at 123.19 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8154,7 +8164,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 127 22.86 0)
+			(at 123.19 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8164,7 +8174,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 27.94 0)
+			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 27.94 0)
+			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +8196,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 127 27.94 0)
+			(at 123.19 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8242,7 +8252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 90.17 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +8361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.242 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -8433,7 +8443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 26.3652 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8669,7 +8679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 191.77 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -8931,7 +8941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 155.702 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -9089,7 +9099,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
 			(at 31.75 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9249,7 +9259,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.9048 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9406,7 +9416,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
 			(at 35.56 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9565,7 +9575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 148.59 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -9735,7 +9745,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.098 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -9817,7 +9827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.1452 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10147,7 +10157,7 @@
 				)
 			)
 		)
-		(property "Value" "TP4056_OUT"
+		(property "Value" "TP4056_IN"
 			(at 19.05 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10157,7 +10167,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 24.13 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10239,7 +10249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.992 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -10396,7 +10406,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10480,7 +10490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 152.4 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -10573,7 +10583,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 51.1048 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10789,7 +10799,7 @@
 		(dnp no)
 		(uuid "df765dab-2feb-4f50-91f9-10750b547987")
 		(property "Reference" "C1"
-			(at 123.19 29.718 0)
+			(at 127.762 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10800,7 +10810,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 120.904 32.258 0)
+			(at 125.476 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10810,7 +10820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_0900PC15J0013"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 133.0452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10892,7 +10902,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 24.13 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10992,7 +11002,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 103.378 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -11073,7 +11083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 146.812 40.64 90)
 			(hide yes)
 			(show_name no)
