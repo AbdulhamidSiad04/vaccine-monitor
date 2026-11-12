@@ -54,12 +54,12 @@
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
-          "fill_mode": 0,
-          "hatch_gap": 1.5,
-          "hatch_orientation": 0.0,
+          "fill_mode": 1,
+          "hatch_gap": 0.5,
+          "hatch_orientation": 45.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
-          "hatch_thickness": 1.0,
+          "hatch_thickness": 0.5,
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
@@ -70,7 +70,28 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|166000000|130075000|ecae4cd9-e7f5-4cb4-86a0-f4c6a438c3d4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_over_copper|155150000|122410000|fceafcd3-a5f8-440b-ab89-c34374875c77|3ca363aa-f1ec-4c6e-8c3c-9040e176b637",
+          ""
+        ],
+        [
+          "silk_over_copper|155150000|125499016|fceafcd3-a5f8-440b-ab89-c34374875c77|beb2bb1b-0452-4015-bccd-418a755eb0dc",
+          ""
+        ],
+        [
+          "silk_over_copper|155150000|133410000|fceafcd3-a5f8-440b-ab89-c34374875c77|688ac9c4-24db-4c74-9368-f15e446931a2",
+          ""
+        ],
+        [
+          "silk_over_copper|155150000|137740000|fceafcd3-a5f8-440b-ab89-c34374875c77|60972cb7-703a-4c8f-922f-f4235c16bd76",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -148,7 +169,7 @@
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
-        "min_resolved_spokes": 2,
+        "min_resolved_spokes": 1,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
@@ -524,7 +545,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -537,7 +558,7 @@
       "method": 0,
       "sort_order": 1
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "bom and placement files\\portable_vaccine_monitor.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -635,6 +656,12 @@
           "label": "Sim.Device",
           "name": "Sim.Device",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
         }
       ],
       "filter_string": "",
