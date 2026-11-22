@@ -56,13 +56,15 @@
   <Watches active="0" update="Never"/>
  </Watch4>
  <Files>
-  <SessionOpenFile windowGroup="DockEditLeft" x="0" y="55" useTextEdit="1" path="main.c" left="0" selected="1" top="40" codecName="Default"/>
+  <SessionOpenFile windowGroup="DockEditLeft" x="68" y="50" useTextEdit="1" path="main.c" left="0" top="28" codecName="Default"/>
   <SessionOpenFile windowGroup="DockEditLeft" x="19" y="46" useTextEdit="1" path="../../Lib/usart.c" left="0" top="28" codecName="Default"/>
   <SessionOpenFile windowGroup="DockEditLeft" x="23" y="216" useTextEdit="1" path="../../Lib/gpio.c" left="0" top="187" codecName="Default"/>
   <SessionOpenFile windowGroup="DockEditLeft" x="11" y="26" useTextEdit="1" path="../../Lib/i2c.h" left="0" top="0" codecName="Default"/>
-  <SessionOpenFile windowGroup="DockEditLeft" x="0" y="0" useTextEdit="1" path="../../Lib/spi.c" left="0" top="15" codecName="Default"/>
-  <SessionOpenFile windowGroup="DockEditLeft" x="0" y="0" useTextEdit="1" path="../../Lib/spi.h" left="0" top="0" codecName="Default"/>
+  <SessionOpenFile windowGroup="DockEditLeft" x="0" y="103" useTextEdit="1" path="../../Lib/spi.c" left="0" top="63" codecName="Default"/>
+  <SessionOpenFile windowGroup="DockEditLeft" x="37" y="30" useTextEdit="1" path="../../Lib/spi.h" left="0" top="3" codecName="Default"/>
   <SessionOpenFile windowGroup="DockEditLeft" x="25" y="2" useTextEdit="1" path="../../Lib/i2c.c" left="0" top="0" codecName="Default"/>
+  <SessionOpenFile windowGroup="DockEditLeft" x="26" y="63" useTextEdit="1" path="../../Lib/st7735.c" left="0" top="58" codecName="Default"/>
+  <SessionOpenFile windowGroup="DockEditLeft" x="24" y="30" useTextEdit="1" path="../../Lib/st7735.h" left="0" selected="1" top="10" codecName="Default"/>
  </Files>
- <EMStudioWindow activeProject="Vaccine_Temp_Monitor" fileDialogDefaultFilter="*.c" autoConnectTarget="J-Link" buildConfiguration="Debug" sessionSettings="" debugSearchFileMap="" fileDialogInitialDirectory="" debugSearchPath="" autoConnectCapabilities="3199"/>
+ <EMStudioWindow activeProject="Vaccine_Temp_Monitor" fileDialogDefaultFilter="*.c" autoConnectTarget="J-Link" buildConfiguration="Debug" sessionSettings="" debugSearchFileMap="C:/Users/Aadsi/OneDrive/Documents/GitHub/Siad_Abdulhamid/software/segger file/main.c&#xa;" fileDialogInitialDirectory="" debugSearchPath="" autoConnectCapabilities="3199"/>
 </session>

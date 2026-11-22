@@ -10,7 +10,7 @@
 // Notes:
 // - Uses SPI1 from the spi lib, SPI and its pins (PB3 SCK, PB5 MOSI) are set up in main
 // - Control pins are plain GPIO outputs, set up in LCD_Init
-//   A0 (DC) = PA0, RESET = PA1, CS = PA4
+//   A0 (DC) = PB9, RESET = PB2, CS = PB4
 //
 ///////////////////////////////////////////////////////////////////////
 
@@ -21,9 +21,9 @@
 #include <stdint.h>
 
 // display control pins
-#define LCD_PORT     GPIOA
-#define LCD_A0_PIN   0      // A0 (DC) low = command, high = data
-#define LCD_RST_PIN  1      // reset, active low
+#define LCD_PORT     GPIOB
+#define LCD_A0_PIN   9      // A0 (DC) low = command, high = data
+#define LCD_RST_PIN  2      // reset, active low
 #define LCD_CS_PIN   4      // chip select, active low
 
 // screen size (native portrait)
