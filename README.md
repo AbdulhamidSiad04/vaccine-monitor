@@ -4,9 +4,11 @@ A battery-powered monitor that sits in or next to a vaccine fridge and warns you
 
 Built for CMPE 2750 (Embedded System Design) at NAIT, Fall 2026.
 
+<!-- Add when the board is fixed:
 ![Finished board](images/finished_board.jpg)
 
 [Watch the demo video](VIDEO_LINK_HERE)
+-->
 
 ## How it works
 
@@ -19,6 +21,12 @@ The STM32 reads the TMP117 over I2C about twice a second and picks a state:
 | Alarm | More than 1 °C outside the range | Red LED + buzzer |
 
 The temperature, sensor ID check and current state also print to a serial terminal over UART (38400 baud).
+
+## Breadboard prototype
+
+First version on a NUCLEO-G031K8 with the TMP117 breakout, ST7735 display, status LEDs and buzzer, here showing the red alarm state.
+
+<img src="images/breadboard_prototype.jpg" width="400">
 
 ## Hardware
 
@@ -48,11 +56,19 @@ The TMP117 temperature register is 1 LSB = 1/128 °C, so the firmware converts i
 
 4-layer board designed in KiCad, assembled by JLCPCB. I left the headers and the charger module off the assembly order and hand-soldered them myself. Gerbers, BOM and placement files are in `pcb/VaccineTempMonitor/portable_vaccine_monitor/`.
 
+- The TMP117 sits on a narrow tab at the top of the board, away from the MCU and regulator, so their heat doesn't skew the reading
+- Mute, reset and on/off switches, plus SWD and UART headers for programming and debugging
+- Test points on 3V3, VSYS, GND, SCL, SDA and the TMP117 alert pin for bring-up
+
+<img src="images/pcb_top.png" width="500">
+
+*Top side, rendered from the production gerbers.*
+
+<!-- Add KiCad screenshots:
 ![Schematic](images/schematic.png)
 
-![PCB layout](images/pcb_layout.png)
-
 ![3D view](images/pcb_3d.png)
+-->
 
 ## Power budget
 
