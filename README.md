@@ -4,11 +4,7 @@ A battery-powered monitor that sits in or next to a vaccine fridge and warns you
 
 Built for CMPE 2750 (Embedded System Design) at NAIT, Fall 2026.
 
-<!-- Add when the board is fixed:
-![Finished board](images/finished_board.jpg)
-
-[Watch the demo video](VIDEO_LINK_HERE)
--->
+![PCB 3D view](images/pcb_3d_top.png)
 
 ## How it works
 
@@ -59,16 +55,13 @@ The TMP117 temperature register is 1 LSB = 1/128 °C, so the firmware converts i
 - The TMP117 sits on a narrow tab at the top of the board, away from the MCU and regulator, so their heat doesn't skew the reading
 - Mute, reset and on/off switches, plus SWD and UART headers for programming and debugging
 - Test points on 3V3, VSYS, GND, SCL, SDA and the TMP117 alert pin for bring-up
+- 100k/100k divider on the battery into PA5 so the MCU can measure battery voltage
 
-<img src="images/pcb_top.png" width="500">
-
-*Top side, rendered from the production gerbers.*
-
-<!-- Add KiCad screenshots:
 ![Schematic](images/schematic.png)
 
-![3D view](images/pcb_3d.png)
--->
+**Bottom side**, with the TP4056 charger module footprint and the board label:
+
+![PCB bottom 3D view](images/pcb_3d_bottom.png)
 
 ## Power budget
 
