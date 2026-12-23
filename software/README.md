@@ -1,3 +1,3 @@
 # Software
 
-All files related to software development should appear in this folder. There may be separate versions for the prototyping phase and PCB phase.
+SEGGER Embedded Studio project for the STM32G031. Open `segger file/Vaccine_Temp_Monitor.emProject`. The drivers it uses are in `../Lib`.

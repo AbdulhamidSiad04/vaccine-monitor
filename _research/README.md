@@ -1,3 +1,3 @@
-# Research Notes / Proposal
+# Research
 
-Save all initial planning documentation here. Also, this is where your .MD for your proposal should be.
+Project proposal and planning notes.
