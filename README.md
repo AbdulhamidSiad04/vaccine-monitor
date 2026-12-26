@@ -6,6 +6,13 @@ Built for CMPE 2750 (Embedded System Design) at NAIT, Fall 2026.
 
 ![PCB 3D view](images/pcb_3d_top.png)
 
+<img src="images/temperature_states.jpg" width="700" alt="Six photos of the board showing safe, warning and alarm on both sides of the 2 to 8 °C range">
+*Real readings on the finished board. Top: getting too warm. Bottom: getting too cold.*
+
+## Demo
+
+[▶ Watch the 2 minute demo](https://drive.google.com/file/d/1g9Bq5TM_9yWLe1mLdvYO_3ZFRQewQY7z/view?usp=sharing)
+
 ## How it works
 
 The STM32 reads the TMP117 over I2C about twice a second and picks a state:
@@ -109,3 +116,4 @@ Board assembled, flashed and tested in November 2026. All components work as exp
 | `pcb/` | KiCad project, gerbers, BOM and placement files |
 | `_research/` | Project proposal |
 | `_datasheets/` | Datasheets for every part |
+
