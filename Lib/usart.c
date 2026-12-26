@@ -17,7 +17,7 @@
 #include <stdio.h>
 #include <ctype.h>
 
-#define BUFFERSIZE 256
+#define BUFFERSIZE 16   // longest sequence is ESC[28;80H plus the NUL
 #define ROWVALUE 28
 #define COLVALUE 80
 
@@ -156,6 +156,7 @@ void _USART_GotoXY (USART_TypeDef * pUSART, int iCol, int iRow)
 if(iCol < 0 || iCol > COLVALUE || iRow < 0 || iRow >ROWVALUE) 
 {
   printf("Error : Out of Range entered");
+  return;
 }
 char Buffer [BUFFERSIZE] = {0};
 //Format an escape sequence based on \x1b[R;CH using sprintf

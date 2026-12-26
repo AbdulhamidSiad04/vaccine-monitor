@@ -65,6 +65,8 @@
       <configuration Name="Common" filter="c;cpp;cxx;cc;h;s;asm;inc" />
       <file file_name="../../Lib/clock.c" />
       <file file_name="../../Lib/clock.h" />
+      <file file_name="../../Lib/font.c" />
+      <file file_name="../../Lib/font.h" />
       <file file_name="../../Lib/gpio.c" />
       <file file_name="../../Lib/gpio.h" />
       <file file_name="../../Lib/i2c.c" />
@@ -74,6 +76,10 @@
       <file file_name="../../Lib/spi.h" />
       <file file_name="../../Lib/st7735.c" />
       <file file_name="../../Lib/st7735.h" />
+      <file file_name="../../Lib/systick.c" />
+      <file file_name="../../Lib/systick.h" />
+      <file file_name="ui.c" />
+      <file file_name="ui.h" />
       <file file_name="../../Lib/usart.c" />
       <file file_name="../../Lib/usart.h" />
     </folder>
